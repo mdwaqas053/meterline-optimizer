@@ -13,3 +13,11 @@ Day 1
 **Learned:** Using `--legacy-peer-deps` in CI ensures consistent installs matching the local Windows environment.
 **Stuck on:** Nothing blocking.
 **Tomorrow:** Build the deterministic cost engine (`src/lib/`) and write unit tests (`src/__tests__/`) with Vitest.
+
+## Day 3
+2026-12-22
+**Hours worked:** 1.0
+**Shipped today:** Built the model pricing catalog (`src/lib/models.ts`), deterministic cost engine (`src/lib/cost-engine.ts`), and Vitest unit tests (`src/__tests__/cost-engine.test.ts`). Resolved missing `vite` peer dependency and verified all 4/4 unit tests pass.
+**Learned:** Installing `vite` and `vite-tsconfig-paths` explicitly is needed when using `--legacy-peer-deps` with Vitest.
+**Stuck on:** Nothing blocking.
+**Tomorrow:** Build the interactive UI/dashboard to connect the cost engine with user inputs and comparison charts.
