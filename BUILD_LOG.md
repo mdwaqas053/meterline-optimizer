@@ -21,3 +21,19 @@ Day 1
 **Learned:** Installing `vite` and `vite-tsconfig-paths` explicitly is needed when using `--legacy-peer-deps` with Vitest.
 **Stuck on:** Nothing blocking.
 **Tomorrow:** Build the interactive UI/dashboard to connect the cost engine with user inputs and comparison charts.
+
+## Day 4
+2026-12-24
+**Hours worked:** 1.0
+**Shipped today:** Built the interactive dashboard UI in `src/app/page.tsx` connecting the deterministic cost engine with workload inputs, baseline vs. recommended savings card, tier filter buttons, Recharts bar chart, and a ranked comparison table. Verified live in Chrome on  (all calculations, colors, and rankings match expectations).
+**Learned:** Next.js App Router client components (`'use client'`) combined with `useMemo` keep live cost recalculations and Recharts updates fast and responsive.
+**Stuck on:** Nothing blocking.
+**Tomorrow:** Polish UI (page title metadata, Zod input validation), test production build, and prepare for Vercel deployment.
+
+## Day 5
+2026-12-26
+**Hours worked:** 0.5
+**Shipped today:** Updated page title and SEO metadata in `src/app/layout.tsx`, verified unit tests (`npm test`) and production build (`npm run build`), and prepared for Vercel live deployment.
+**Learned:** Next.js `Metadata` API handles tab titles and descriptions cleanly from the root layout, and running `npm run build` locally catches issues before deployment.
+**Stuck on:** Nothing blocking.
+**Next:** Deploy live to Vercel and test the public URL.
