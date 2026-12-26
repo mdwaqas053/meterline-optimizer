@@ -37,3 +37,4 @@ Day 1
 **Learned:** Next.js `Metadata` API handles tab titles and descriptions cleanly from the root layout, and running `npm run build` locally catches issues before deployment.
 **Stuck on:** Nothing blocking.
 **Next:** Deploy live to Vercel and test the public URL.
+**Live URL:** https://meterline-optimizer-beryl.vercel.app/
